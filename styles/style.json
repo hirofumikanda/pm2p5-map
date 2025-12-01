@@ -1,0 +1,883 @@
+{
+  "version": 8,
+  "sources": {
+    "pm2p5_000": {
+      "type": "raster-dem",
+      "url": "pmtiles:///pm2p5-map/data/pm2p5_20251129_t00_3857_terrainrgb.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 4,
+      "attribution": "<a href='https://ads.atmosphere.copernicus.eu/datasets/cams-global-atmospheric-composition-forecasts' target='_blank'>Processed from CAMS global atmospheric composition forecasts data accessed on 20251129</a>"
+    },
+    "pm2p5_001": {
+      "type": "raster-dem",
+      "url": "pmtiles:///pm2p5-map/data/pm2p5_20251129_t01_3857_terrainrgb.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 4,
+      "attribution": "<a href='https://ads.atmosphere.copernicus.eu/datasets/cams-global-atmospheric-composition-forecasts' target='_blank'>Processed from CAMS global atmospheric composition forecasts data accessed on 20251129</a>"
+    },
+    "pm2p5_002": {
+      "type": "raster-dem",
+      "url": "pmtiles:///pm2p5-map/data/pm2p5_20251129_t02_3857_terrainrgb.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 4,
+      "attribution": "<a href='https://ads.atmosphere.copernicus.eu/datasets/cams-global-atmospheric-composition-forecasts' target='_blank'>Processed from CAMS global atmospheric composition forecasts data accessed on 20251129</a>"
+    },
+    "pm2p5_003": {
+      "type": "raster-dem",
+      "url": "pmtiles:///pm2p5-map/data/pm2p5_20251129_t03_3857_terrainrgb.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 4,
+      "attribution": "<a href='https://ads.atmosphere.copernicus.eu/datasets/cams-global-atmospheric-composition-forecasts' target='_blank'>Processed from CAMS global atmospheric composition forecasts data accessed on 20251129</a>"
+    },
+    "pm2p5_004": {
+      "type": "raster-dem",
+      "url": "pmtiles:///pm2p5-map/data/pm2p5_20251129_t04_3857_terrainrgb.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 4,
+      "attribution": "<a href='https://ads.atmosphere.copernicus.eu/datasets/cams-global-atmospheric-composition-forecasts' target='_blank'>Processed from CAMS global atmospheric composition forecasts data accessed on 20251129</a>"
+    },
+    "pm2p5_005": {
+      "type": "raster-dem",
+      "url": "pmtiles:///pm2p5-map/data/pm2p5_20251129_t05_3857_terrainrgb.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 4,
+      "attribution": "<a href='https://ads.atmosphere.copernicus.eu/datasets/cams-global-atmospheric-composition-forecasts' target='_blank'>Processed from CAMS global atmospheric composition forecasts data accessed on 20251129</a>"
+    },
+    "pm2p5_006": {
+      "type": "raster-dem",
+      "url": "pmtiles:///pm2p5-map/data/pm2p5_20251129_t06_3857_terrainrgb.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 4,
+      "attribution": "<a href='https://ads.atmosphere.copernicus.eu/datasets/cams-global-atmospheric-composition-forecasts' target='_blank'>Processed from CAMS global atmospheric composition forecasts data accessed on 20251129</a>"
+    },
+    "pm2p5_007": {
+      "type": "raster-dem",
+      "url": "pmtiles:///pm2p5-map/data/pm2p5_20251129_t07_3857_terrainrgb.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 4,
+      "attribution": "<a href='https://ads.atmosphere.copernicus.eu/datasets/cams-global-atmospheric-composition-forecasts' target='_blank'>Processed from CAMS global atmospheric composition forecasts data accessed on 20251129</a>"
+    },
+    "pm2p5_008": {
+      "type": "raster-dem",
+      "url": "pmtiles:///pm2p5-map/data/pm2p5_20251129_t08_3857_terrainrgb.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 4,
+      "attribution": "<a href='https://ads.atmosphere.copernicus.eu/datasets/cams-global-atmospheric-composition-forecasts' target='_blank'>Processed from CAMS global atmospheric composition forecasts data accessed on 20251129</a>"
+    },
+    "pm2p5_009": {
+      "type": "raster-dem",
+      "url": "pmtiles:///pm2p5-map/data/pm2p5_20251129_t09_3857_terrainrgb.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 4,
+      "attribution": "<a href='https://ads.atmosphere.copernicus.eu/datasets/cams-global-atmospheric-composition-forecasts' target='_blank'>Processed from CAMS global atmospheric composition forecasts data accessed on 20251129</a>"
+    },
+    "pm2p5_010": {
+      "type": "raster-dem",
+      "url": "pmtiles:///pm2p5-map/data/pm2p5_20251129_t10_3857_terrainrgb.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 4,
+      "attribution": "<a href='https://ads.atmosphere.copernicus.eu/datasets/cams-global-atmospheric-composition-forecasts' target='_blank'>Processed from CAMS global atmospheric composition forecasts data accessed on 20251129</a>"
+    },
+    "pm2p5_011": {
+      "type": "raster-dem",
+      "url": "pmtiles:///pm2p5-map/data/pm2p5_20251129_t11_3857_terrainrgb.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 4,
+      "attribution": "<a href='https://ads.atmosphere.copernicus.eu/datasets/cams-global-atmospheric-composition-forecasts' target='_blank'>Processed from CAMS global atmospheric composition forecasts data accessed on 20251129</a>"
+    },
+    "pm2p5_012": {
+      "type": "raster-dem",
+      "url": "pmtiles:///pm2p5-map/data/pm2p5_20251129_t12_3857_terrainrgb.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 4,
+      "attribution": "<a href='https://ads.atmosphere.copernicus.eu/datasets/cams-global-atmospheric-composition-forecasts' target='_blank'>Processed from CAMS global atmospheric composition forecasts data accessed on 20251129</a>"
+    },
+    "pm2p5_013": {
+      "type": "raster-dem",
+      "url": "pmtiles:///pm2p5-map/data/pm2p5_20251129_t13_3857_terrainrgb.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 4,
+      "attribution": "<a href='https://ads.atmosphere.copernicus.eu/datasets/cams-global-atmospheric-composition-forecasts' target='_blank'>Processed from CAMS global atmospheric composition forecasts data accessed on 20251129</a>"
+    },
+    "pm2p5_014": {
+      "type": "raster-dem",
+      "url": "pmtiles:///pm2p5-map/data/pm2p5_20251129_t14_3857_terrainrgb.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 4,
+      "attribution": "<a href='https://ads.atmosphere.copernicus.eu/datasets/cams-global-atmospheric-composition-forecasts' target='_blank'>Processed from CAMS global atmospheric composition forecasts data accessed on 20251129</a>"
+    },
+    "pm2p5_015": {
+      "type": "raster-dem",
+      "url": "pmtiles:///pm2p5-map/data/pm2p5_20251129_t15_3857_terrainrgb.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 4,
+      "attribution": "<a href='https://ads.atmosphere.copernicus.eu/datasets/cams-global-atmospheric-composition-forecasts' target='_blank'>Processed from CAMS global atmospheric composition forecasts data accessed on 20251129</a>"
+    },
+    "pm2p5_016": {
+      "type": "raster-dem",
+      "url": "pmtiles:///pm2p5-map/data/pm2p5_20251129_t16_3857_terrainrgb.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 4,
+      "attribution": "<a href='https://ads.atmosphere.copernicus.eu/datasets/cams-global-atmospheric-composition-forecasts' target='_blank'>Processed from CAMS global atmospheric composition forecasts data accessed on 20251129</a>"
+    },
+    "pm2p5_017": {
+      "type": "raster-dem",
+      "url": "pmtiles:///pm2p5-map/data/pm2p5_20251129_t17_3857_terrainrgb.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 4,
+      "attribution": "<a href='https://ads.atmosphere.copernicus.eu/datasets/cams-global-atmospheric-composition-forecasts' target='_blank'>Processed from CAMS global atmospheric composition forecasts data accessed on 20251129</a>"
+    },
+    "pm2p5_018": {
+      "type": "raster-dem",
+      "url": "pmtiles:///pm2p5-map/data/pm2p5_20251129_t18_3857_terrainrgb.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 4,
+      "attribution": "<a href='https://ads.atmosphere.copernicus.eu/datasets/cams-global-atmospheric-composition-forecasts' target='_blank'>Processed from CAMS global atmospheric composition forecasts data accessed on 20251129</a>"
+    },
+    "pm2p5_019": {
+      "type": "raster-dem",
+      "url": "pmtiles:///pm2p5-map/data/pm2p5_20251129_t19_3857_terrainrgb.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 4,
+      "attribution": "<a href='https://ads.atmosphere.copernicus.eu/datasets/cams-global-atmospheric-composition-forecasts' target='_blank'>Processed from CAMS global atmospheric composition forecasts data accessed on 20251129</a>"
+    },
+    "pm2p5_020": {
+      "type": "raster-dem",
+      "url": "pmtiles:///pm2p5-map/data/pm2p5_20251129_t20_3857_terrainrgb.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 4,
+      "attribution": "<a href='https://ads.atmosphere.copernicus.eu/datasets/cams-global-atmospheric-composition-forecasts' target='_blank'>Processed from CAMS global atmospheric composition forecasts data accessed on 20251129</a>"
+    },
+    "pm2p5_021": {
+      "type": "raster-dem",
+      "url": "pmtiles:///pm2p5-map/data/pm2p5_20251129_t21_3857_terrainrgb.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 4,
+      "attribution": "<a href='https://ads.atmosphere.copernicus.eu/datasets/cams-global-atmospheric-composition-forecasts' target='_blank'>Processed from CAMS global atmospheric composition forecasts data accessed on 20251129</a>"
+    },
+    "pm2p5_022": {
+      "type": "raster-dem",
+      "url": "pmtiles:///pm2p5-map/data/pm2p5_20251129_t22_3857_terrainrgb.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 4,
+      "attribution": "<a href='https://ads.atmosphere.copernicus.eu/datasets/cams-global-atmospheric-composition-forecasts' target='_blank'>Processed from CAMS global atmospheric composition forecasts data accessed on 20251129</a>"
+    },
+    "pm2p5_023": {
+      "type": "raster-dem",
+      "url": "pmtiles:///pm2p5-map/data/pm2p5_20251129_t23_3857_terrainrgb.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 4,
+      "attribution": "<a href='https://ads.atmosphere.copernicus.eu/datasets/cams-global-atmospheric-composition-forecasts' target='_blank'>Processed from CAMS global atmospheric composition forecasts data accessed on 20251129</a>"
+    },
+    "osm": {
+      "type": "raster",
+      "tiles": ["https://tile.openstreetmap.org/{z}/{x}/{y}.png"],
+      "minzoom": 0,
+      "maxzoom": 19,
+      "tileSize": 256,
+      "attribution": "<a href=\"https://www.openstreetmap.org/copyright\" target=\"_blank\">&copy; OpenStreetMap contributors</a>"
+    }
+  },
+  "glyphs": "font/{fontstack}/{range}.pbf",
+  "layers": [
+    {
+      "id": "osm",
+      "type": "raster",
+      "source": "osm",
+      "minzoom": 0
+    },
+    {
+      "id": "pm2p5-relief_000",
+      "type": "color-relief",
+      "source": "pm2p5_000",
+      "paint": {
+        "color-relief-color": [
+          "interpolate",
+          ["linear"],
+          ["elevation"],
+          0,
+          "rgba(146, 208, 80, 0.25)",
+          12,
+          "rgba(255, 255, 0, 0.40)",
+          35,
+          "rgba(255, 192, 0, 0.55)",
+          55,
+          "rgba(255, 0, 0, 0.70)",
+          150,
+          "rgba(112, 48, 160, 0.80)",
+          250,
+          "rgba(192, 0, 0, 0.90)"
+        ],
+        "color-relief-opacity": 0.5
+      },
+      "minzoom": 0
+    },
+    {
+      "id": "pm2p5-relief_001",
+      "type": "color-relief",
+      "source": "pm2p5_001",
+      "layout": {
+        "visibility": "none"
+      },
+      "paint": {
+        "color-relief-color": [
+          "interpolate",
+          ["linear"],
+          ["elevation"],
+          0,
+          "rgba(146, 208, 80, 0.25)",
+          12,
+          "rgba(255, 255, 0, 0.40)",
+          35,
+          "rgba(255, 192, 0, 0.55)",
+          55,
+          "rgba(255, 0, 0, 0.70)",
+          150,
+          "rgba(112, 48, 160, 0.80)",
+          250,
+          "rgba(192, 0, 0, 0.90)"
+        ],
+        "color-relief-opacity": 0.5
+      },
+      "minzoom": 0
+    },
+    {
+      "id": "pm2p5-relief_002",
+      "type": "color-relief",
+      "source": "pm2p5_002",
+      "layout": {
+        "visibility": "none"
+      },
+      "paint": {
+        "color-relief-color": [
+          "interpolate",
+          ["linear"],
+          ["elevation"],
+          0,
+          "rgba(146, 208, 80, 0.25)",
+          12,
+          "rgba(255, 255, 0, 0.40)",
+          35,
+          "rgba(255, 192, 0, 0.55)",
+          55,
+          "rgba(255, 0, 0, 0.70)",
+          150,
+          "rgba(112, 48, 160, 0.80)",
+          250,
+          "rgba(192, 0, 0, 0.90)"
+        ],
+        "color-relief-opacity": 0.5
+      },
+      "minzoom": 0
+    },
+    {
+      "id": "pm2p5-relief_003",
+      "type": "color-relief",
+      "source": "pm2p5_003",
+      "layout": {
+        "visibility": "none"
+      },
+      "paint": {
+        "color-relief-color": [
+          "interpolate",
+          ["linear"],
+          ["elevation"],
+          0,
+          "rgba(146, 208, 80, 0.25)",
+          12,
+          "rgba(255, 255, 0, 0.40)",
+          35,
+          "rgba(255, 192, 0, 0.55)",
+          55,
+          "rgba(255, 0, 0, 0.70)",
+          150,
+          "rgba(112, 48, 160, 0.80)",
+          250,
+          "rgba(192, 0, 0, 0.90)"
+        ],
+        "color-relief-opacity": 0.5
+      },
+      "minzoom": 0
+    },
+    {
+      "id": "pm2p5-relief_004",
+      "type": "color-relief",
+      "source": "pm2p5_004",
+      "layout": {
+        "visibility": "none"
+      },
+      "paint": {
+        "color-relief-color": [
+          "interpolate",
+          ["linear"],
+          ["elevation"],
+          0,
+          "rgba(146, 208, 80, 0.25)",
+          12,
+          "rgba(255, 255, 0, 0.40)",
+          35,
+          "rgba(255, 192, 0, 0.55)",
+          55,
+          "rgba(255, 0, 0, 0.70)",
+          150,
+          "rgba(112, 48, 160, 0.80)",
+          250,
+          "rgba(192, 0, 0, 0.90)"
+        ],
+        "color-relief-opacity": 0.5
+      },
+      "minzoom": 0
+    },
+    {
+      "id": "pm2p5-relief_005",
+      "type": "color-relief",
+      "source": "pm2p5_005",
+      "layout": {
+        "visibility": "none"
+      },
+      "paint": {
+        "color-relief-color": [
+          "interpolate",
+          ["linear"],
+          ["elevation"],
+          0,
+          "rgba(146, 208, 80, 0.25)",
+          12,
+          "rgba(255, 255, 0, 0.40)",
+          35,
+          "rgba(255, 192, 0, 0.55)",
+          55,
+          "rgba(255, 0, 0, 0.70)",
+          150,
+          "rgba(112, 48, 160, 0.80)",
+          250,
+          "rgba(192, 0, 0, 0.90)"
+        ],
+        "color-relief-opacity": 0.5
+      },
+      "minzoom": 0
+    },
+    {
+      "id": "pm2p5-relief_006",
+      "type": "color-relief",
+      "source": "pm2p5_006",
+      "paint": {
+        "color-relief-color": [
+          "interpolate",
+          ["linear"],
+          ["elevation"],
+          0,
+          "rgba(146, 208, 80, 0.25)",
+          12,
+          "rgba(255, 255, 0, 0.40)",
+          35,
+          "rgba(255, 192, 0, 0.55)",
+          55,
+          "rgba(255, 0, 0, 0.70)",
+          150,
+          "rgba(112, 48, 160, 0.80)",
+          250,
+          "rgba(192, 0, 0, 0.90)"
+        ],
+        "color-relief-opacity": 0.5
+      },
+      "minzoom": 0,
+      "layout": {
+        "visibility": "none"
+      }
+    },
+    {
+      "id": "pm2p5-relief_007",
+      "type": "color-relief",
+      "source": "pm2p5_007",
+      "paint": {
+        "color-relief-color": [
+          "interpolate",
+          ["linear"],
+          ["elevation"],
+          0,
+          "rgba(146, 208, 80, 0.25)",
+          12,
+          "rgba(255, 255, 0, 0.40)",
+          35,
+          "rgba(255, 192, 0, 0.55)",
+          55,
+          "rgba(255, 0, 0, 0.70)",
+          150,
+          "rgba(112, 48, 160, 0.80)",
+          250,
+          "rgba(192, 0, 0, 0.90)"
+        ],
+        "color-relief-opacity": 0.5
+      },
+      "minzoom": 0,
+      "layout": {
+        "visibility": "none"
+      }
+    },
+    {
+      "id": "pm2p5-relief_008",
+      "type": "color-relief",
+      "source": "pm2p5_008",
+      "paint": {
+        "color-relief-color": [
+          "interpolate",
+          ["linear"],
+          ["elevation"],
+          0,
+          "rgba(146, 208, 80, 0.25)",
+          12,
+          "rgba(255, 255, 0, 0.40)",
+          35,
+          "rgba(255, 192, 0, 0.55)",
+          55,
+          "rgba(255, 0, 0, 0.70)",
+          150,
+          "rgba(112, 48, 160, 0.80)",
+          250,
+          "rgba(192, 0, 0, 0.90)"
+        ],
+        "color-relief-opacity": 0.5
+      },
+      "minzoom": 0,
+      "layout": {
+        "visibility": "none"
+      }
+    },
+    {
+      "id": "pm2p5-relief_009",
+      "type": "color-relief",
+      "source": "pm2p5_009",
+      "paint": {
+        "color-relief-color": [
+          "interpolate",
+          ["linear"],
+          ["elevation"],
+          0,
+          "rgba(146, 208, 80, 0.25)",
+          12,
+          "rgba(255, 255, 0, 0.40)",
+          35,
+          "rgba(255, 192, 0, 0.55)",
+          55,
+          "rgba(255, 0, 0, 0.70)",
+          150,
+          "rgba(112, 48, 160, 0.80)",
+          250,
+          "rgba(192, 0, 0, 0.90)"
+        ],
+        "color-relief-opacity": 0.5
+      },
+      "minzoom": 0,
+      "layout": {
+        "visibility": "none"
+      }
+    },
+    {
+      "id": "pm2p5-relief_010",
+      "type": "color-relief",
+      "source": "pm2p5_010",
+      "paint": {
+        "color-relief-color": [
+          "interpolate",
+          ["linear"],
+          ["elevation"],
+          0,
+          "rgba(146, 208, 80, 0.25)",
+          12,
+          "rgba(255, 255, 0, 0.40)",
+          35,
+          "rgba(255, 192, 0, 0.55)",
+          55,
+          "rgba(255, 0, 0, 0.70)",
+          150,
+          "rgba(112, 48, 160, 0.80)",
+          250,
+          "rgba(192, 0, 0, 0.90)"
+        ],
+        "color-relief-opacity": 0.5
+      },
+      "minzoom": 0,
+      "layout": {
+        "visibility": "none"
+      }
+    },
+    {
+      "id": "pm2p5-relief_011",
+      "type": "color-relief",
+      "source": "pm2p5_011",
+      "paint": {
+        "color-relief-color": [
+          "interpolate",
+          ["linear"],
+          ["elevation"],
+          0,
+          "rgba(146, 208, 80, 0.25)",
+          12,
+          "rgba(255, 255, 0, 0.40)",
+          35,
+          "rgba(255, 192, 0, 0.55)",
+          55,
+          "rgba(255, 0, 0, 0.70)",
+          150,
+          "rgba(112, 48, 160, 0.80)",
+          250,
+          "rgba(192, 0, 0, 0.90)"
+        ],
+        "color-relief-opacity": 0.5
+      },
+      "minzoom": 0,
+      "layout": {
+        "visibility": "none"
+      }
+    },
+    {
+      "id": "pm2p5-relief_012",
+      "type": "color-relief",
+      "source": "pm2p5_012",
+      "paint": {
+        "color-relief-color": [
+          "interpolate",
+          ["linear"],
+          ["elevation"],
+          0,
+          "rgba(146, 208, 80, 0.25)",
+          12,
+          "rgba(255, 255, 0, 0.40)",
+          35,
+          "rgba(255, 192, 0, 0.55)",
+          55,
+          "rgba(255, 0, 0, 0.70)",
+          150,
+          "rgba(112, 48, 160, 0.80)",
+          250,
+          "rgba(192, 0, 0, 0.90)"
+        ],
+        "color-relief-opacity": 0.5
+      },
+      "minzoom": 0,
+      "layout": {
+        "visibility": "none"
+      }
+    },
+    {
+      "id": "pm2p5-relief_013",
+      "type": "color-relief",
+      "source": "pm2p5_013",
+      "paint": {
+        "color-relief-color": [
+          "interpolate",
+          ["linear"],
+          ["elevation"],
+          0,
+          "rgba(146, 208, 80, 0.25)",
+          12,
+          "rgba(255, 255, 0, 0.40)",
+          35,
+          "rgba(255, 192, 0, 0.55)",
+          55,
+          "rgba(255, 0, 0, 0.70)",
+          150,
+          "rgba(112, 48, 160, 0.80)",
+          250,
+          "rgba(192, 0, 0, 0.90)"
+        ],
+        "color-relief-opacity": 0.5
+      },
+      "minzoom": 0,
+      "layout": {
+        "visibility": "none"
+      }
+    },
+    {
+      "id": "pm2p5-relief_014",
+      "type": "color-relief",
+      "source": "pm2p5_014",
+      "paint": {
+        "color-relief-color": [
+          "interpolate",
+          ["linear"],
+          ["elevation"],
+          0,
+          "rgba(146, 208, 80, 0.25)",
+          12,
+          "rgba(255, 255, 0, 0.40)",
+          35,
+          "rgba(255, 192, 0, 0.55)",
+          55,
+          "rgba(255, 0, 0, 0.70)",
+          150,
+          "rgba(112, 48, 160, 0.80)",
+          250,
+          "rgba(192, 0, 0, 0.90)"
+        ],
+        "color-relief-opacity": 0.5
+      },
+      "minzoom": 0,
+      "layout": {
+        "visibility": "none"
+      }
+    },
+    {
+      "id": "pm2p5-relief_015",
+      "type": "color-relief",
+      "source": "pm2p5_015",
+      "paint": {
+        "color-relief-color": [
+          "interpolate",
+          ["linear"],
+          ["elevation"],
+          0,
+          "rgba(146, 208, 80, 0.25)",
+          12,
+          "rgba(255, 255, 0, 0.40)",
+          35,
+          "rgba(255, 192, 0, 0.55)",
+          55,
+          "rgba(255, 0, 0, 0.70)",
+          150,
+          "rgba(112, 48, 160, 0.80)",
+          250,
+          "rgba(192, 0, 0, 0.90)"
+        ],
+        "color-relief-opacity": 0.5
+      },
+      "minzoom": 0,
+      "layout": {
+        "visibility": "none"
+      }
+    },
+    {
+      "id": "pm2p5-relief_016",
+      "type": "color-relief",
+      "source": "pm2p5_016",
+      "paint": {
+        "color-relief-color": [
+          "interpolate",
+          ["linear"],
+          ["elevation"],
+          0,
+          "rgba(146, 208, 80, 0.25)",
+          12,
+          "rgba(255, 255, 0, 0.40)",
+          35,
+          "rgba(255, 192, 0, 0.55)",
+          55,
+          "rgba(255, 0, 0, 0.70)",
+          150,
+          "rgba(112, 48, 160, 0.80)",
+          250,
+          "rgba(192, 0, 0, 0.90)"
+        ],
+        "color-relief-opacity": 0.5
+      },
+      "minzoom": 0,
+      "layout": {
+        "visibility": "none"
+      }
+    },
+    {
+      "id": "pm2p5-relief_017",
+      "type": "color-relief",
+      "source": "pm2p5_017",
+      "paint": {
+        "color-relief-color": [
+          "interpolate",
+          ["linear"],
+          ["elevation"],
+          0,
+          "rgba(146, 208, 80, 0.25)",
+          12,
+          "rgba(255, 255, 0, 0.40)",
+          35,
+          "rgba(255, 192, 0, 0.55)",
+          55,
+          "rgba(255, 0, 0, 0.70)",
+          150,
+          "rgba(112, 48, 160, 0.80)",
+          250,
+          "rgba(192, 0, 0, 0.90)"
+        ],
+        "color-relief-opacity": 0.5
+      },
+      "minzoom": 0,
+      "layout": {
+        "visibility": "none"
+      }
+    },
+    {
+      "id": "pm2p5-relief_018",
+      "type": "color-relief",
+      "source": "pm2p5_018",
+      "paint": {
+        "color-relief-color": [
+          "interpolate",
+          ["linear"],
+          ["elevation"],
+          0,
+          "rgba(146, 208, 80, 0.25)",
+          12,
+          "rgba(255, 255, 0, 0.40)",
+          35,
+          "rgba(255, 192, 0, 0.55)",
+          55,
+          "rgba(255, 0, 0, 0.70)",
+          150,
+          "rgba(112, 48, 160, 0.80)",
+          250,
+          "rgba(192, 0, 0, 0.90)"
+        ],
+        "color-relief-opacity": 0.5
+      },
+      "minzoom": 0,
+      "layout": {
+        "visibility": "none"
+      }
+    },
+    {
+      "id": "pm2p5-relief_019",
+      "type": "color-relief",
+      "source": "pm2p5_019",
+      "paint": {
+        "color-relief-color": [
+          "interpolate",
+          ["linear"],
+          ["elevation"],
+          0,
+          "rgba(146, 208, 80, 0.25)",
+          12,
+          "rgba(255, 255, 0, 0.40)",
+          35,
+          "rgba(255, 192, 0, 0.55)",
+          55,
+          "rgba(255, 0, 0, 0.70)",
+          150,
+          "rgba(112, 48, 160, 0.80)",
+          250,
+          "rgba(192, 0, 0, 0.90)"
+        ],
+        "color-relief-opacity": 0.5
+      },
+      "minzoom": 0,
+      "layout": {
+        "visibility": "none"
+      }
+    },
+    {
+      "id": "pm2p5-relief_020",
+      "type": "color-relief",
+      "source": "pm2p5_020",
+      "paint": {
+        "color-relief-color": [
+          "interpolate",
+          ["linear"],
+          ["elevation"],
+          0,
+          "rgba(146, 208, 80, 0.25)",
+          12,
+          "rgba(255, 255, 0, 0.40)",
+          35,
+          "rgba(255, 192, 0, 0.55)",
+          55,
+          "rgba(255, 0, 0, 0.70)",
+          150,
+          "rgba(112, 48, 160, 0.80)",
+          250,
+          "rgba(192, 0, 0, 0.90)"
+        ],
+        "color-relief-opacity": 0.5
+      },
+      "minzoom": 0,
+      "layout": {
+        "visibility": "none"
+      }
+    },
+    {
+      "id": "pm2p5-relief_021",
+      "type": "color-relief",
+      "source": "pm2p5_021",
+      "paint": {
+        "color-relief-color": [
+          "interpolate",
+          ["linear"],
+          ["elevation"],
+          0,
+          "rgba(146, 208, 80, 0.25)",
+          12,
+          "rgba(255, 255, 0, 0.40)",
+          35,
+          "rgba(255, 192, 0, 0.55)",
+          55,
+          "rgba(255, 0, 0, 0.70)",
+          150,
+          "rgba(112, 48, 160, 0.80)",
+          250,
+          "rgba(192, 0, 0, 0.90)"
+        ],
+        "color-relief-opacity": 0.5
+      },
+      "minzoom": 0,
+      "layout": {
+        "visibility": "none"
+      }
+    },
+    {
+      "id": "pm2p5-relief_022",
+      "type": "color-relief",
+      "source": "pm2p5_022",
+      "paint": {
+        "color-relief-color": [
+          "interpolate",
+          ["linear"],
+          ["elevation"],
+          0,
+          "rgba(146, 208, 80, 0.25)",
+          12,
+          "rgba(255, 255, 0, 0.40)",
+          35,
+          "rgba(255, 192, 0, 0.55)",
+          55,
+          "rgba(255, 0, 0, 0.70)",
+          150,
+          "rgba(112, 48, 160, 0.80)",
+          250,
+          "rgba(192, 0, 0, 0.90)"
+        ],
+        "color-relief-opacity": 0.5
+      },
+      "minzoom": 0,
+      "layout": {
+        "visibility": "none"
+      }
+    },
+    {
+      "id": "pm2p5-relief_023",
+      "type": "color-relief",
+      "source": "pm2p5_023",
+      "paint": {
+        "color-relief-color": [
+          "interpolate",
+          ["linear"],
+          ["elevation"],
+          0,
+          "rgba(146, 208, 80, 0.25)",
+          12,
+          "rgba(255, 255, 0, 0.40)",
+          35,
+          "rgba(255, 192, 0, 0.55)",
+          55,
+          "rgba(255, 0, 0, 0.70)",
+          150,
+          "rgba(112, 48, 160, 0.80)",
+          250,
+          "rgba(192, 0, 0, 0.90)"
+        ],
+        "color-relief-opacity": 0.5
+      },
+      "minzoom": 0,
+      "layout": {
+        "visibility": "none"
+      }
+    }
+  ]
+}
